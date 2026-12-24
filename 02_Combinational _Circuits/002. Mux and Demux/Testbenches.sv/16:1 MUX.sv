@@ -1,0 +1,58 @@
+module mux16_1_tb;
+  logic [15:0]i;
+  logic [3:0]s;
+  logic y;
+  mux16_1 DUT (.i(i),.s(s),.y(y));
+  initial begin
+    i=16'b0000000000000001;
+    s=4'b0000; #5;
+    $display("i=%b,s=%b,y=%b",i,s,y);
+    i=16'b0000000000000010;
+    s=4'b0001; #5;
+    $display("i=%b,s=%b,y=%b",i,s,y);
+    i=16'b0000000000000100;
+    s=4'b0010; #5;
+    $display("i=%b,s=%b,y=%b",i,s,y);
+    i=16'b0000000000001000;
+    s=4'b0011; #5;
+    $display("i=%b,s=%b,y=%b",i,s,y);
+    i=16'b0000000000010000;
+    s=4'b0100; #5;
+    $display("i=%b,s=%b,y=%b",i,s,y);
+    i=16'b0000000000100000;
+    s=4'b0101; #5;
+    $display("i=%b,s=%b,y=%b",i,s,y);
+    i=16'b0000000001000000;
+    s=4'b0110; #5;
+    $display("i=%b,s=%b,y=%b",i,s,y);
+    i=16'b0000000010000000;
+    s=4'b0111; #5;
+    $display("i=%b,s=%b,y=%b",i,s,y);
+    i=16'b0000000100000000;
+    s=4'b1000; #5;
+    $display("i=%b,s=%b,y=%b",i,s,y);
+    i=16'b0000001000000000;
+    s=4'b1001; #5;
+    $display("i=%b,s=%b,y=%b",i,s,y);
+    i=16'b0000010000000000;
+    s=4'b1010; #5;
+    $display("i=%b,s=%b,y=%b",i,s,y);
+    i=16'b0000100000000000;
+    s=4'b1011; #5;
+    $display("i=%b,s=%b,y=%b",i,s,y);
+    i=16'b0001000000000000;
+    s=4'b1100; #5;
+    $display("i=%b,s=%b,y=%b",i,s,y);
+    i=16'b0010000000000000;
+    s=4'b1101; #5;
+    $display("i=%b,s=%b,y=%b",i,s,y);
+    i=16'b0100000000000000;
+    s=4'b1110; #5;
+    $display("i=%b,s=%b,y=%b",i,s,y);
+    i=16'b1000000000000000;
+    s=4'b1111; #5;
+    $display("i=%b,s=%b,y=%b",i,s,y);
+    $finish;
+  end
+endmodule
+    
